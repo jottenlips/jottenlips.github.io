@@ -10,7 +10,7 @@ Fountain Bluff is a 200 ft cliff sky island in Illinois with nothing but iron li
 
 ![small](https://raw.githubusercontent.com/jottenlips/jottenlips.github.io/main/multipitch-movember-2026-img/illinois-multipitch.jpg)
 
-This is the first time I belayed my friends up a pitch. It was an easy 5.7, but my goal was more rope management and getting my three other friends up than climbing. I verified the systems a couple times on the ground and after ample checking shouted out to Michael and the others, "on belay!".
+This is the first time I belayed my friends up a pitch from above. It was an easy 5.7, but my goal was more rope management and getting my three other friends up than climbing. I verified the systems a couple times on the ground and after ample checking shouted out to Michael and the others, "on belay!".
 
 ![small](https://raw.githubusercontent.com/jottenlips/jottenlips.github.io/main/multipitch-movember-2026-img/lead-first-pitch.JPG)
 
