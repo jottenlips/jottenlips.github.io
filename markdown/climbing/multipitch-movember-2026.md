@@ -66,7 +66,7 @@ The finger crack on pitch 2 was no joke. I had some trouble traversing from the 
 
 ![small](https://raw.githubusercontent.com/jottenlips/jottenlips.github.io/main/multipitch-movember-2026-img/money-pitch.JPG)
 
-Luckily it was a cold day with only light gusts, and the friction was amazing. Pitches 3 and 4 were the highlights for me, but 5 and 6 were super interesting too, heading up to the giant ledge and around the arete. There are some massive features, and you'll want to avoid a swing on the arete, so place good directionals for your follower. Nate crushed it and linked 5 and 6 into one ~70 m pitch for me to follow.
+It was a cold day with only light gusts, and the friction was amazing. Pitches 3 and 4 were the highlights for me, but 5 and 6 were super interesting too, heading up to the giant ledge and around the arete. There are some massive features, and you'll want to avoid a swing on the arete, so place good directionals for your follower. Nate crushed it and linked 5 and 6 into one ~70 m pitch for me to follow.
 
 ![small](https://raw.githubusercontent.com/jottenlips/jottenlips.github.io/main/multipitch-movember-2026-img/startofpitch6.JPG)
 
