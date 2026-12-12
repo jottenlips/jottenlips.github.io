@@ -1,6 +1,6 @@
 # Cancer
 
-![extrasmall](https://innovative-project-q9p9v.ampt.app/finding-out-8-30-2025-img/cancerpet.png)
+![extrasmall](https://raw.githubusercontent.com/jottenlips/jottenlips.github.io/main/finding-out-8-30-2025-img/cancerpet.png)
 
 [Summer 2025: The Summer I Got Cancer](finding-out-8-30-2025/)
 
