@@ -10,25 +10,27 @@ Fountain Bluff is a 200 ft cliff sky island in Illinois with nothing but iron li
 
 ![small](https://raw.githubusercontent.com/jottenlips/jottenlips.github.io/main/multipitch-movember-2026-img/illinois-multipitch.jpg)
 
+![small](https://raw.githubusercontent.com/jottenlips/jottenlips.github.io/main/multipitch-movember-2026-img/liesegang-rings-sandstone.JPG)
+
 This was the first time I'd belayed friends up a pitch from above. It was an easy 5.7, but my goal was less about the climbing and more about rope management and getting my three friends up safely. I'd practiced the systems a couple of times on the ground, and after plenty of checking, I shouted down to Michael and the others: "On belay!"
 
 ![small](https://raw.githubusercontent.com/jottenlips/jottenlips.github.io/main/multipitch-movember-2026-img/lead-first-pitch.JPG)
 
+![small](https://raw.githubusercontent.com/jottenlips/jottenlips.github.io/main/multipitch-movember-2026-img/train-first-pitch.JPG)
+
+Once everyone else made it up, we went in reverse order and they belayed me to the top.
+
+![small](https://raw.githubusercontent.com/jottenlips/jottenlips.github.io/main/multipitch-movember-2026-img/michael-following.JPG)
+
 ![small](https://raw.githubusercontent.com/jottenlips/jottenlips.github.io/main/multipitch-movember-2026-img/following-second-pitch.JPG)
 
 ![small](https://raw.githubusercontent.com/jottenlips/jottenlips.github.io/main/multipitch-movember-2026-img/top-second-pitch.JPG)
-
-![small](https://raw.githubusercontent.com/jottenlips/jottenlips.github.io/main/multipitch-movember-2026-img/liesegang-rings-sandstone.JPG)
 
 We finished the day on a couple of sport routes.
 
 ![small](https://raw.githubusercontent.com/jottenlips/jottenlips.github.io/main/multipitch-movember-2026-img/jackson-gaia-send.JPG)
 
 ![small](https://raw.githubusercontent.com/jottenlips/jottenlips.github.io/main/multipitch-movember-2026-img/mike-hueco-gaia.JPG)
-
-![small](https://raw.githubusercontent.com/jottenlips/jottenlips.github.io/main/multipitch-movember-2026-img/michael-following.JPG)
-
-![small](https://raw.githubusercontent.com/jottenlips/jottenlips.github.io/main/multipitch-movember-2026-img/train-first-pitch.JPG)
 
 ![small](https://raw.githubusercontent.com/jottenlips/jottenlips.github.io/main/multipitch-movember-2026-img/mushroom.JPG)
 
