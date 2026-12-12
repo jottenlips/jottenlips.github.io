@@ -60,7 +60,7 @@ We got to the base of Armatron. Another party soon joined us.
 
 ![small](https://raw.githubusercontent.com/jottenlips/jottenlips.github.io/main/multipitch-movember-2026-img/IMG_3326.JPG)
 
-Luckily they were taking another route and we only had to share the first belay. Regardless, Nate decided to link the first two pitches to free up space. That was the longest 5.9 I had ever followed! It was 70m exactly (229 feet)...almost like the route developers planned it to be a full rope length ;). We were at pitches 3 and 4.
+Luckily they were taking another route and we only had to share the first belay. Regardless, Nate decided to link the first two pitches to free up space. That was the longest 5.9 I had ever followed! It was 70m exactly (229 feet)...almost like the route developers planned it to be a full rope length ;).
 
 The finger crack on pitch 2 was no joke. I had some trouble traversing from the left crack to the right crack onto the jugs. Probably worth going right sooner. Pitch 3, the money pitch, was unreal. At least 100 ft of amazing brown and black solid Aztec sandstone that has been baking in the sun exposed for a few million years.
 
@@ -70,7 +70,7 @@ It was a cold day with only light gusts, and the friction was amazing. Pitches 3
 
 ![small](https://raw.githubusercontent.com/jottenlips/jottenlips.github.io/main/multipitch-movember-2026-img/startofpitch6.JPG)
 
-Once we topped out the route, there was still a bit of climbing left to reach the summit of Juniper Peak. We stayed roped up for it. Unless you scramble around on the far left, there's a mini bonus pitch of 5.6 or 5.7 directly past the boulder with the big lightning crack. At the top we found the giant juniper tree, signed the summit register in the ammo can, sent a few satellite messages, and started our descent.
+Once we topped out the route, there was still a bit of climbing left to reach the summit of Juniper Peak. We stayed roped up for it. Unless you scramble around on the far left, there's a mini bonus pitch of 5.6 or 5.7 directly past the boulder with the big lightning crack. At the top we found the giant juniper tree, signed the summit register in the ammo can, and sent a few satellite messages.
 
 ![small](https://raw.githubusercontent.com/jottenlips/jottenlips.github.io/main/multipitch-movember-2026-img/topping-out-rainbow-wall-behind.JPG)
 
