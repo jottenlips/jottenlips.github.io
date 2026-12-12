@@ -4,7 +4,7 @@ November 2026
 
 ## The warmup
 
-We were planning on going to Jackson Falls all season, after multiple reschedules and conflicts, we ended up planning a trip to Fountain Bluff instead since it was about an hour closer to St. Louis. This prooved to be a great decision. We had an excellent day of climbing and it was good practice for me to get in the right headspace for my trip to Red Rocks later that month.
+We'd been planning to go to Jackson Falls all season, but after multiple reschedules and conflicts, we went to Fountain Bluff instead, since it's about an hour closer to St. Louis. It turned out to be a great decision. We had an excellent day of climbing, and it was good practice for getting into the right headspace for my Red Rocks trip later that month.
 
 Fountain Bluff is a 200 ft cliff sky island in Illinois with nothing but iron liesegang rings, sandstone, and bolts all the way up.
 
