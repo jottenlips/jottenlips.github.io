@@ -80,9 +80,7 @@ At the top of Juniper Peak, we saw a peregrine falcon perched on the pitch 6 bel
 
 ![small](https://raw.githubusercontent.com/jottenlips/jottenlips.github.io/main/multipitch-movember-2026-img/peregrine-falcon.JPG)
 
-<video controls playsinline preload="metadata" style="max-width:100%;height:auto;">
-  <source src="https://jottenlips.github.io/multipitch-movember-2026-vid/peregrine-movie.mp4" type="video/mp4">
-</video>
+<video controls playsinline preload="metadata" style="max-width:100%;height:auto;"><source src="https://jottenlips.github.io/multipitch-movember-2026-vid/peregrine-movie.mp4" type="video/mp4"></video>
 
 We had totally underestimated the descent, mostly because I was slow hiking down in my climbing shoes. The other party had talked me out of bringing hiking shoes up. Eventually we made it back to our bags, threw on hiking shoes, and ate some lunch and shot the shit. Even in proper shoes, the rest of the hike out was slow going because my legs were cooked. They should rename it Legatron: the route gets your calves and the descent gets your quads and knees. My arms felt fine! We found a slightly longer way out with less scrambling. As we reached the car, headlamps started glowing on the Rainbow Wall. Those folks were in for a long night of climbing! For us, it was time for a few rounds of sushi.
 
@@ -92,6 +90,4 @@ P.S. If you're picking anyone up, get into the park before 5 p.m.
 
 ![small](https://raw.githubusercontent.com/jottenlips/jottenlips.github.io/main/multipitch-movember-2026-img/waterfall-on-descent.JPG)
 
-<video controls playsinline preload="metadata" style="max-width:100%;height:auto;">
-  <source src="https://jottenlips.github.io/multipitch-movember-2026-vid/full-day.mp4" type="video/mp4">
-</video>
+<video controls playsinline preload="metadata" style="max-width:100%;height:auto;"><source src="https://jottenlips.github.io/multipitch-movember-2026-vid/full-day.mp4" type="video/mp4"></video>
