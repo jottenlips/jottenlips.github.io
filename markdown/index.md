@@ -31,38 +31,3 @@ Here are a few of my favorite charities.
 
 > The largest nonprofit funder of blood cancer research, dedicated to curing blood cancer and supporting patients and families.
 
----
-
-# [Vestaboard](https://www.vestaboard.com/)
-
-[Update My Board](https://vb.plus/JOHNFRANKE)
-
-<style>
-  iframe.vb {
-    border: none;
-    width: 100%;
-    height: 424px;
-  }
-  @media (max-width: 600px) {
-    iframe.vb {
-      width: 340px;
-      height: 181px;
-    }
-  }
-</style>
-
-<iframe 
-  class="vb"
-  src="https://digital.vestaboard.com/599c0a40V4c65V42cdV9b44Veb5045c630f3" 
-  scrolling="no">
-</iframe>
-
-[Vestaboard Developer Blog](https://docs.vestaboard.com/blog)
-
----
-
-## Like what I do?
-
-Sponsor me on GitHub or buy some [music](https://ottobahn.bandcamp.com/)
-
-<iframe src="https://github.com/sponsors/jottenlips/card" title="Sponsor jottenlips" height="225" width="340" style="border: 0;"></iframe>
