@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jottenlips.github.io/sitemap.xml

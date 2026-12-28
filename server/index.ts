@@ -202,11 +202,7 @@ api.post("/track", async (req, res) => {
       data.add("day:" + now.slice(0, 10), 1),
       data.add("page:" + toKey(path), 1),
       data.add("country:" + country, 1),
-      data.set(
-        "ip:" + ipHash,
-        { country, visits: { $add: 1 }, lastSeen: now },
-        { default: { firstSeen: now } }
-      ),
+      data.add("ip:" + ipHash, 1),
     ]);
   } catch (err) {
     console.error("track failed", err);
